@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xml>
+    <Name value="GenDroneCapp" />
+    <DisplayName value="GenDrone - Capp00" />
+    <Description value="Capp00 personality disc for robotic drones. Requires GenDrone Core." />
+    <Author value="Genosis" />
+    <Version value="0.4.0" />
+    <SkipWithAntiCheat value="true" />
+</xml>

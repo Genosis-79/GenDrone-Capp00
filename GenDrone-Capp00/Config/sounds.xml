@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configs>
+    <append xpath="/Sounds">
+        <SoundDataNode name="gdvoice_capp_drone_command">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_command follow wheregoing" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_command follow" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_command stay dont leave" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_command stay" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_empty">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_empty" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_enemy_sense">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_enemy_sense birds" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_enemy_sense heads up" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_enemy_sense" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_enemy_engauge">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_enemy_engage blowminds" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_enemy_engage" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_greeting">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_greeting hi" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_greeting Hullo" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_heal">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_heal ontheway" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_heal" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_other">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_greeting Hullo" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_shutdown">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_shutdown ohno" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_shutdown" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_take">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?Drone_take 2" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_take" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_takefail">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_takefail 2" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_takefail" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_wakeup">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_wakeup coffee" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_wakeup good morning" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_attack">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Drone.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_enemy_engage blowminds" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_enemy_engage" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_capp_drone_attack_stun">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Drone.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_enemy_engage blowminds" />
+            <AudioClip ClipName="#@modfolder:Resources/CappDroneSounds.unity3d?drone_enemy_engage" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+    </append>
+</configs>
